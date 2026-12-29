@@ -1,0 +1,1 @@
+{"name": "Mata Fechada", "short_name": "Mata Fechada", "start_url": "./", "scope": "./", "display": "fullscreen", "orientation": "landscape", "background_color": "#0f1a12", "theme_color": "#0f1a12", "icons": [{"src": "icone-512.png", "sizes": "512x512", "type": "image/png"}, {"src": "icone-180.png", "sizes": "180x180", "type": "image/png"}]}
